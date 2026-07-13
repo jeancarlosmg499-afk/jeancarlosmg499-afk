@@ -22,15 +22,20 @@ automatización de procesos, integración de APIs y sistemas web a medida.
 Diseño e implemento herramientas que **mejoran la atención al cliente, reducen tareas repetitivas y conectan plataformas** para optimizar la operación de empresas, restaurantes y plataformas de servicios.
 
 - 🤖 Agentes de IA conversacionales (WhatsApp, web y redes sociales)
+- 🌐 Plataformas **SaaS multi-tenant** con **Next.js, TypeScript y PostgreSQL**
 - ⚙️ Automatización de procesos con **n8n**
 - 🔌 Integración de APIs REST, webhooks y pasarelas de pago
 - 💬 **WhatsApp Cloud API** · **Meta Graph API** (Facebook / Instagram)
 - 🖥️ Sistemas administrativos y paneles web
-- 🧩 Backend con **PHP, Node.js y MySQL**
+- 🧩 Backend con **Node.js, PHP, PostgreSQL y MySQL**
 - ☁️ Despliegue en **VPS** con **Docker** y **Coolify**
 - 🧠 Modelos de **OpenAI, Claude y Gemini**
 
 ## 🧠 Proyectos destacados
+
+### 🧱 Plataforma SaaS multi-tenant para negocios
+Sistema de gestión completo construido con **Next.js, TypeScript, PostgreSQL y Prisma**, con arquitectura multi-tenant, autenticación, reservas, pagos en línea y panel administrativo.
+> `Next.js` · `TypeScript` · `PostgreSQL` · `Prisma` · `Multi-tenant` · `Autenticación` · `Pagos online` · `Tests (Vitest / Playwright)`
 
 ### 🍔 Agente de IA para restaurantes
 Atención y gestión de pedidos por WhatsApp con IA, n8n y una plataforma administrativa propia.
@@ -60,15 +65,18 @@ Creación y seguimiento de planes nutricionales personalizados.
 
 **Frontend**
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Bases de datos**
+**Bases de datos & ORM**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
 **Automatización & IA**
 
@@ -92,6 +100,12 @@ Creación y seguimiento de planes nutricionales personalizados.
 ![VPS](https://img.shields.io/badge/VPS-0B4F6C?style=flat-square&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Testing & Validación**
+
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 
 ## 📫 Contacto
 
